@@ -1,0 +1,14 @@
+---
+- name: Create user on all Linux servers
+  hosts: linux_servers
+  become: yes
+
+  tasks:
+    - name: Create devops user
+      user:
+        name: RahulG 
+        uid: 3002
+        comment: SysAdminUser 
+        shell: /bin/bash
+        state: present
+

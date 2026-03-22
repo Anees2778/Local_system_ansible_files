@@ -1,0 +1,23 @@
+---
+- name: Manage firewalld state
+  hosts: linux_servers
+  become: true
+
+  tasks:
+    - name: Get firewalld status
+      systemd:
+        name: firewalld
+      register: fw_status
+
+    - name: Restart firewalld if running
+      systemd:
+        name: firewalld
+        state: restarted
+      when: fw_status.status.ActiveState == "active"
+
+    - name: Start firewalld if not running
+      systemd:
+        name: firewalld
+        state: started
+        enabled: true
+      when: fw_status.status.ActiveState != "active"

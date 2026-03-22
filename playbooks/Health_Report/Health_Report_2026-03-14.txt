@@ -1,0 +1,75 @@
+=============================================================
+=================== System Health Report ====================
+=============================================================
+Hostname: "192.168.56.105"
+------------------------------------
+------------------------------------
+Uptime :-
+" 11:24:11 up 56 min,  3 users,  load average: 0.24, 0.05, 0.02"
+-------------------------------------------------------------
+Free Memory :-
+"              total        used        free      shared  buff/cache   available
+Mem:           1778         251         781           8         745        1357
+Swap:          1023           0        1023"
+-------------------------------------------------------------
+Disk Utilisation :-
+"Filesystem                   Size  Used Avail Use% Mounted on
+devtmpfs                     872M     0  872M   0% /dev
+tmpfs                        890M  164K  890M   1% /dev/shm
+tmpfs                        890M  8.6M  881M   1% /run
+tmpfs                        890M     0  890M   0% /sys/fs/cgroup
+/dev/sda1                     19G  5.4G   13G  31% /
+/dev/sr1                      12G   12G     0 100% /mnt/cdrom
+/dev/mapper/vg_data-lv_data  7.0G   83M  6.9G   2% /data
+tmpfs                        178M     0  178M   0% /run/user/0"
+
+=============================================================
+=================== System Health Report ====================
+=============================================================
+Hostname: "192.168.56.105"
+------------------------------------
+------------------------------------
+Uptime :-
+" 11:25:11 up 57 min,  3 users,  load average: 0.33, 0.09, 0.03"
+-------------------------------------------------------------
+Free Memory :-
+"              total        used        free      shared  buff/cache   available
+Mem:           1778         247         785           8         745        1361
+Swap:          1023           0        1023"
+-------------------------------------------------------------
+Disk Utilisation :-
+"Filesystem                   Size  Used Avail Use% Mounted on
+devtmpfs                     872M     0  872M   0% /dev
+tmpfs                        890M  164K  890M   1% /dev/shm
+tmpfs                        890M  8.6M  881M   1% /run
+tmpfs                        890M     0  890M   0% /sys/fs/cgroup
+/dev/sda1                     19G  5.4G   13G  31% /
+/dev/sr1                      12G   12G     0 100% /mnt/cdrom
+/dev/mapper/vg_data-lv_data  7.0G   83M  6.9G   2% /data
+tmpfs                        178M     0  178M   0% /run/user/0"
+
+=============================================================
+=================== System Health Report ====================
+=============================================================
+Hostname: "192.168.56.105"
+------------------------------------
+------------------------------------
+Uptime :-
+" 11:26:11 up 58 min,  3 users,  load average: 0.65, 0.19, 0.06"
+-------------------------------------------------------------
+Free Memory :-
+"              total        used        free      shared  buff/cache   available
+Mem:           1778         250         782           8         745        1358
+Swap:          1023           0        1023"
+-------------------------------------------------------------
+Disk Utilisation :-
+"Filesystem                   Size  Used Avail Use% Mounted on
+devtmpfs                     872M     0  872M   0% /dev
+tmpfs                        890M  164K  890M   1% /dev/shm
+tmpfs                        890M  8.6M  881M   1% /run
+tmpfs                        890M     0  890M   0% /sys/fs/cgroup
+/dev/sda1                     19G  5.4G   13G  31% /
+/dev/sr1                      12G   12G     0 100% /mnt/cdrom
+/dev/mapper/vg_data-lv_data  7.0G   83M  6.9G   2% /data
+tmpfs                        178M     0  178M   0% /run/user/0"
+

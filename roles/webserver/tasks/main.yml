@@ -1,0 +1,6 @@
+---
+# tasks file for webserver
+- name: Installing packages with the help of OS-aware role
+  hosts: all
+  gather_facts: yes
+  become: true

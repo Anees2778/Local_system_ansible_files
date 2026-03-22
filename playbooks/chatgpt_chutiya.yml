@@ -1,0 +1,35 @@
+---
+- name: Configure Apache to run on port 80
+  hosts: all
+  become: true
+
+  vars:
+    http_port: 80
+
+  tasks:
+
+    - name: Comment existing Listen directives in main config
+      lineinfile:
+        path: /etc/httpd/conf/httpd.conf
+        regexp: '^Listen'
+        line: '# Listen disabled by Ansible'
+        backup: yes
+
+    - name: Remove old custom port configs (if any)
+      file:
+        path: /etc/httpd/conf.d/port.conf
+        state: absent
+
+    - name: Deploy new port configuration
+      template:
+        src: /etc/ansible/templates/port.conf.j2
+        dest: /etc/httpd/conf.d/port.conf
+        validate: '/usr/sbin/apachectl -t -f %s'
+      notify: restart_httpd
+
+  handlers:
+    - name: restart_httpd
+      service:
+        name: httpd
+        state: restarted
+

@@ -1,0 +1,9 @@
+---
+- name: Test 
+  hosts: all
+  become: true
+
+  tasks:
+    - name: checking os family
+      debug:
+        msg: "{{ distribution }}"

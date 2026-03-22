@@ -1,0 +1,9 @@
+---
+person:
+  name:Anees
+  role:Linux Admin
+  skills:
+   - Linux
+   - Ansible
+   - AWS
+   - Python

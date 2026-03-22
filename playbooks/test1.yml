@@ -1,0 +1,19 @@
+---
+- name: Cat the /home/Hello_world.txt file and save the output in a file
+  hosts: all
+  become: false
+  
+  tasks:
+    - name: Do cat file
+      command: "cat /home/Hello_world.txt"
+      register: cat_out
+
+
+    - name: copy the data to new file on control node
+      delegate_to: localhost
+      run_once: false
+      lineinfile:
+        path: /etc/ansible/playbooks/Health_Report/test1
+        line: "{{ cat_out.stdout }}"
+        create: yes
+        insertafter: EOF

@@ -1,0 +1,6 @@
+---
+- name: apache setup
+  hosts: all
+  become: true
+  roles:
+    - apache

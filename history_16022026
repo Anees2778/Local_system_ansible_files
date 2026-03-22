@@ -1,0 +1,1000 @@
+    1  yum install nginx -y
+    2  clear
+    3  bnc
+    4  df -h
+    5  cd data
+    6  cd /data
+    7  ll
+    8  mkdir repo_backup
+    9  cd repo_backup/
+   10  pwd
+   11  cd /etc/yum.repos.d/
+   12  ll
+   13  cp base.repo appstream.repo /data/repo_backup/.
+   14  ll /data/repo_backup
+   15  ll
+   16  rm appstream.repo base.repo 
+   17  cat>base.repo
+   18  cat>appstream.repo
+   19  yum repolist all
+   20  yum search python
+   21  curl -I http://content/rhel9.0/x86_64/dvd/BaseOS/
+   22  ll
+   23  rm base.repo appstream.repo 
+   24  cp /data/repo_backup/* .
+   25  ll
+   26  vi base.repo 
+   27  vi appstream.repo 
+   28  yum repolist all
+   29  yum clean all
+   30  yum makecache
+   31  cat /etc/passwd
+   32  cat /etc/fstab 
+   33  history
+   34  cd
+   35  lsblk
+   36  vgs\
+   37  vgs
+   38  df -h
+   39  cd /data
+   40  ll
+   41  cd abcd
+   42  ll
+   43  cat>text
+   44  sed -n 4p
+   45  sed -n 4p text
+   46  sed -n 5p text
+   47  sed -i s/Sunil/SUNIL/g text
+   48  sed -n 5p text
+   49  sed -i -e '2d' text
+   50  cat yest
+   51  cat test
+   52  cat Test
+   53  cat text
+   54  df -h
+   55  df -h|awk '{print $4}'
+   56  df -h|awk '{print $5}'
+   57  df -h|awk '{print $5}'|sed s/%//g
+   58  df -h|awk '{print $5}'|sed s/%//g|sort -n
+   59  df -h|awk '{print $5}'|sed s/%//g|sort 
+   60  df -h|awk '{print $5}'|sed s/%//g|sort -n
+   61  ls -Zl /etc
+   62  ps -eZf |heah
+   63  ps -eZf |head
+   64  cd /data
+   65  cd abcd
+   66  ll
+   67  cat>s1.sh
+   68  sh s1.sh 
+   69  cd
+   70  ps -eZf|grep -i s1
+   71  ps -eZf |
+   72  ps -eZf 
+   73  ps -eZf |grep s1.sh
+   74  ps -ef |grep s1.sh
+   75  kill -9 7712
+   76  cd /data/abcd
+   77  ll
+   78  vm s1.sh s2.sh
+   79  mv s1.sh s2.sh
+   80  cat passwd.log 
+   81  cd /var/log
+   82  ls -lrt
+   83  tail -100f secure
+   84  init 0
+   85  w
+   86  chvt anees
+   87  grep anees /etc/passwd
+   88  id anees
+   89  grep wheel /etc/sudoers
+   90  usermod -G wheel anees
+   91  id anees
+   92  groupadd sysadmin
+   93  usermod -G sysadmin anees
+   94  id anees
+   95  usermod -aG wheel anees
+   96  id anees
+   97  cat /etc/passwd
+   98  usermod shusheel
+   99  adduser shusheel
+  100  cat /etc/passwd
+  101  vi /etc/passwd
+  102  su - sid
+  103   mkdir -p /home/sid
+  104  su - sid
+  105  usermod -G 1002 sid
+  106  su - sid
+  107  usermod -g wheel sid
+  108  su - sid
+  109  userdel -r sid
+  110  vi /etc/passwd
+  111  su - sid
+  112  grep useradd /etc
+  113  grep -r useradd /etc
+  114  cat /etc/default/useradd
+  115  cd /data/abcd/
+  116  ls-lrt
+  117  ll -l
+  118  cat /etc/passwd
+  119  cat /etc/group
+  120  cd ..
+  121  chown -r anees:sysadmin abcd
+  122  chown -R anees:sysadmin abcd
+  123  ls abcd
+  124  ll abcd
+  125  chmod 2755 abcd
+  126  ll abcd
+  127  ls -l abcd
+  128  ls -ld abcd
+  129  cd abcd
+  130  touch s1.log
+  131  ll
+  132  su - anees
+  133  getengorce
+  134  getenforce
+  135  ll /var/www/htm
+  136  cd /var/www
+  137  cd /var
+  138  ls -lrt
+  139  cd
+  140  systemctl status httpd
+  141  yum install httpd -y
+  142  systemctl status httpd
+  143  systemctl enable --now httpd
+  144  systemctl status httpd
+  145  cd /var/www
+  146  ls -lrt
+  147  cat htmp
+  148  cat html
+  149  cd htmp
+  150  cd html
+  151  ll
+  152  cat /etc/httpd/conf/httpd.conf
+  153  curl http://localhost:82
+  154  vi /etc/httpd/conf/httpd.conf
+  155  curl http://localhost:82
+  156  systemctl restart httpd
+  157  systemctl status httpd
+  158  cat /var/log/audit/audit.log |grep -i sealert
+  159  cat /var/log/audit/audit.log 
+  160  sealert -a /var/log/audit/audit.log 
+  161  date
+  162  pwd
+  163  semanage port -l | grep http_port_t
+  164  semanage port -a -t http_port_t -p tcp 82
+  165  semanage port -l | grep http_port_t
+  166  systemctl restart httpd
+  167  systemctl status httpd
+  168  curl http://localhost:82
+  169  ls -Zd /var/www/html
+  170  history
+  171  sealert -a /var/log/audit/audit.log 
+  172  semanage port -a -t http_port_t -p tcp 82
+  173  netstat|grep 82
+  174  netstat|grep
+  175  cd
+  176  ss
+  177  ss -l
+  178  ss -l|grep 82
+  179  curl http://localhost:82
+  180  ss -l|grep 82
+  181  ss -tul|grep 82
+  182  ss -tuln|grep 82
+  183  ss -tuln
+  184  ss -tul
+  185  ss -tul|grep -i http
+  186  ss -tuln|grep 82
+  187  ss -tul|grep -i 
+  188  firewall-cmd --list-all
+  189  clear
+  190  man nas
+  191  man samba
+  192  bc
+  193  cd /data/abcd/
+  194  ll
+  195  cd shared
+  196  su - anees
+  197  su - amar
+  198  cd /data
+  199  ll
+  200  rm init.d
+  201  ll
+  202  cd abcd
+  203  ll
+  204  mkdir shared
+  205  chmod :sysadmin shared
+  206  chown :sysadmin shared
+  207  ls -l shared
+  208  ls -ld shared
+  209  chmod 2755 shared
+  210  chmod 3755 shared
+  211  ls -ld shared
+  212  chmod 4755 shared
+  213  ls -ld shared
+  214  chmod 2755 shared
+  215  ls -ld shared
+  216  chmod 1755 shared
+  217  ls -ld shared
+  218  ip a
+  219  chmod 1775 shared
+  220  ll
+  221  chmod 2775 shared
+  222  groupadd -aG sysadmin amar
+  223  usermod -aG sysadmin amar
+  224  cd shared
+  225  cat>s1.sh
+  226  cd /var/log
+  227  cat messages 
+  228  cd
+  229  ps -ef|grep -i s1.sh
+  230  useradd linda
+  231  passwd linda
+  232  su - linda
+  233  mkdir -p /data/profs
+  234  mkdir -p /data/students
+  235  addgroup profs
+  236  groupadd profs
+  237  groupadd student
+  238  chgrp student /data/students/
+  239  chgrp profs /data/profs/
+  240  chmod 1770 /data/students/
+  241  chmod 1770 /data/profs/
+  242  chown anees /data/profs/
+  243  chown anees /data/students/
+  244  chmod -R 1770 /data/students/
+  245  chmod -R 1770 /data/profs/
+  246  man setfacl
+  247  setfacl -m d:g:profs:r /data/students/
+  248  bc
+  249  su - linda
+  250  chmod -R 3770 /data/students/
+  251  chmod -R 3770 /data/profs/
+  252  systemctl status chronyd
+  253  date
+  254  chronyc tracking
+  255  chronyc makestep
+  256  chronyc tracking
+  257  date
+  258  ll
+  259  df -h
+  260  cd /data
+  261  ll
+  262  cd abcd
+  263  ll
+  264  cat>s1.sh
+  265  ll
+  266  sh s1.sh 
+  267  cat user_report_20251228.txt 
+  268  vi s1.sh 
+  269  rm user_report_20251228.txt 
+  270  sh s1.sh 
+  271  cat user_report_20251228.txt 
+  272  clear
+  273  cat user_report_20251228.txt 
+  274  cat /etc/passwd
+  275  vi s1.sh 
+  276  sh s1.sh 
+  277  cd /data/abcd
+  278  ls -lrt
+  279  cat s1.sh 
+  280  vi s1.sh 
+  281  sh s1.sh 
+  282  cat user_report_20251228.txt 
+  283  vi s1.sh 
+  284  sh s1.sh 
+  285  vi s1.sh 
+  286  sh s1.sh 
+  287  cat user_report_20251228.txt 
+  288  cats1.sh 
+  289  cat s1.sh 
+  290  cat /etc/passwd
+  291  useradd v1009503
+  292  useradd v1010391
+  293  useradd v1014391
+  294  useradd v1017872
+  295  vi s1.sh 
+  296  ansible
+  297  ansible --version
+  298  ip a
+  299  vi /etc/fstab
+  300  init 6
+  301  clear
+  302  vi /etc/fstab
+  303  journalctl -xb
+  304  journalctl -xb|grep -i failed
+  305  vi /etc/fstab
+  306  init 6
+  307  clear
+  308  df -h
+  309  Firewall-cmd status
+  310  systemctl status firewall-cmd
+  311  date
+  312  firewall man
+  313  man firewall
+  314  systemctl status firewalld
+  315  firewall-cmd --state
+  316  firewall-cmd --list-all
+  317  firewall-cmd --list-allfirewall-cmd --list-services
+  318  firewall-cmd --list-services
+  319  firewall-cmd --list-all
+  320  lsblk
+  321  clear
+  322  ip a
+  323  ssh 192.168.56.106
+  324  cd /rtc
+  325  cd /etc
+  326  ls -lrt|grep -i ssh
+  327  cd ssh
+  328  ls -lrt
+  329  cat ssh_config.d
+  330  cd ssh_config.d
+  331  ls -lrt
+  332  cat 05-redhat.conf 
+  333  cd /
+  334  cd .ssh
+  335  ls -lart|grep -i profile
+  336  cd
+  337  ls -lart|grep -i profile
+  338  cat ssh_config.d
+  339  cat .bash_profile
+  340  PS='033[33mroot@Linux033[0m'
+  341  vi .bash_profile
+  342  clear
+  343  cd /etc
+  344  pwd
+  345  ls -lrt|grep -i ssh
+  346  cd ssh
+  347  ls -lrt
+  348  cat ssh_config
+  349  cat ssh_config|grep -v #
+  350  cat ssh_config|grep -v '#'
+  351  cd /etc/ssh/ssh_config.d
+  352  ls -lrt
+  353  pwd
+  354  cat 05-redhat.conf |grep -v '#'
+  355  pwd
+  356  cd ..
+  357  ls -lrt
+  358  cat 
+  359  cat sshd_config
+  360  cat sshd_config|grep -v '#'
+  361  cat sshd_config|grep -i port
+  362  vi sshd_config 
+  363  >
+  364  /
+  365  pwd
+  366  cd
+  367  netstat -tuln|grep -i 22
+  368  netstat -tuln|grep -i 2200
+  369  systemctl status sshd
+  370  systemctl reload sshd
+  371  systemctl status sshd
+  372  ip a
+  373  systemctl status sshd
+  374  cat /var/log/messages
+  375  systemctl status sshd
+  376  dmesg
+  377  systemctl status firewalld
+  378  firewalld -list--all
+  379  firewalld --list-all
+  380  man firewalld
+  381  firewall-cmd --list-all
+  382  firewall-cmd --add port=2200
+  383  man firewall-cmd
+  384  firewall-cmd --add-port=2200
+  385  firewall-cmd --add-port=2200/tcp
+  386  firewall-cmd -permanent --add-port=2200/tcp
+  387  man firewall-cmd
+  388  firewall-cmd -permanent --add-port=2200/tcp
+  389  firewall-cmd --permanent --add-port=2200/tcp
+  390  firewall-cmd reload
+  391  systemctl status firewalld
+  392  systemctl reload firewalld
+  393  systemctl status firewalld
+  394  firewall-cmd --list-all
+  395  sshd -t
+  396  systemctl status sshd
+  397  systemctl stop sshd
+  398  systemctl status sshd
+  399  systemctl start sshd
+  400  journalctl -xe
+  401  systemctl start sshd
+  402  systemctl status sshd
+  403  systemctl stop sshd
+  404  systemctl status sshd
+  405  ps -ef|grep -i sshd
+  406  systemctl start sshd
+  407  systemctl status sshd.service
+  408  systemctl start sshd
+  409  systemctl stop sshd
+  410  systemctl status sshd.service
+  411  systemctl stop sshd
+  412  systemctl start sshd
+  413  systemctl status sshd.service
+  414  juornalctl -xeu sshd
+  415  journalctl -xeu sshd
+  416  journalctl -xeu sshd|grep -i SEL
+  417  journalctl -xeu sshd|grep -i block
+  418  journalctl -xeu sshd|grep -i start
+  419  journalctl -xeu sshd|grep -i sshd
+  420  journalctl -xeu sshd|grep -i 2200
+  421  yum install -y policycoreutils-python-utils
+  422  df -h
+  423  init 0
+  424  systemctl status sshd
+  425  systemctl stop sshd
+  426  systemctl status sshd
+  427  df -h
+  428  lsblk
+  429  mkdir -p /mnt/cdrom
+  430  mount /dev/sr1 /mnt/cdrom
+  431  yum install -y policycoreutils-python-utils
+  432  ping -c 8.8.8.8
+  433  ping  8.8.8.8
+  434  cd /etc/sshd
+  435  cd /etc/ssh
+  436  ls -lrt
+  437  vi sshd_config 
+  438  cd
+  439  firewall-cmd --permanent --remove-port=2200
+  440  firewall-cmd --permanent --remove-port=2200/tcp
+  441  systemctl restart firewalld
+  442  systemctl status firewalld
+  443  systemctl status sshd
+  444  systemctl start sshd
+  445  systemctl status sshd
+  446  ip a
+  447  systemctl status sshd
+  448  systemctl status sshd.service
+  449  systemctl status firewalld
+  450  init 6
+  451  clear
+  452  bc
+  453  journalctl -xeu ssh
+  454  cd /var/log
+  455  ls -lrt
+  456  cd secure
+  457  cat secure
+  458  setinforce 0
+  459  setenforce 0
+  460  cd /etc/ssh/
+  461  ls -lrt
+  462  vi sshd_config 
+  463  systemctl stop sshd
+  464  systemctl status sshd
+  465  firewall-cmd --list-all
+  466  firewall-cmd --permanent --add-port=2200/tcp
+  467  firewall-cmd --list-all
+  468  systemctl restart firewalld
+  469  systemctl status firewalld
+  470  cd
+  471  systemctl status sshd
+  472  systemctl start' sshd
+  473  systemctl start sshd
+  474  systemctl status sshd
+  475  cd /etc/ssh/
+  476  cat sshd
+  477  cat sshd_config 
+  478  vi sshd_config 
+  479  systemctl stop sshd
+  480  firewall-cmd --list-all
+  481  firewall-cmd --permanent --remove-port=2200/tcp
+  482  systemctl restart firewalld
+  483  systemctl status firewalld
+  484  pwd
+  485  ls -lrt
+  486  vi sshd_config 
+  487  setenforce 1
+  488  getenforce
+  489  systemctl stop sshd
+  490  systemctl stop firewalld 
+  491  firewall-cmd --permanent --remove-port=2200/tcp
+  492  systemctl start firewalld 
+  493  firewall-cmd --permanent --remove-port=2200/tcp
+  494  systemctl restart firewalld 
+  495  cd /etc/ssh/
+  496  vi sshd_config 
+  497  systemctl status sshd
+  498  systemctl start sshd
+  499  systemctl status sshd
+  500  init 0
+  501  clear
+  502  bc
+  503  cd /var/log
+  504  ls -lrt
+  505  tail -30f secure
+  506  pwd
+  507  cd
+  508  firewall-cmd --list-all
+  509  firewall-cmd --permanent --add-port=2200/tcp
+  510  systemctl restart firewalld
+  511  systemctl statusfirewalld
+  512  systemctl status firewalld
+  513  systemctl status sshd
+  514  systemctl start sshd
+  515  systemctl status sshd
+  516  clear
+  517  nmcli device status
+  518  nmcli conn show Ethernet|grep -i address
+  519  nmcli con mod Ethernet -ipv4.addresses 192.168.56.105/24
+  520  nmcli conn show Ethernet|grep -i method
+  521  nmcli con mod Ethernet -ipv4.addresses=192.168.56.105/24
+  522  nmcli con mod Ethernet -ipv4.address=192.168.56.105/24
+  523  nmcli con mod "Ethernet" -ipv4.addresses 192.168.56.105/24
+  524  nmcli device status Ethernet
+  525  nmcli conn show Ethernet
+  526  systemctl restart NetworkManager
+  527  nmcli conn show Ethernet|grep -i addre
+  528  clear
+  529  ip a
+  530  df -h
+  531  clear
+  532  lsblk
+  533  vi /etc/fstab 
+  534  mount -a
+  535  df -h
+  536  cd /etc/yum.repos.d/
+  537  ls
+  538  ll
+  539  cat appstream.repo 
+  540  cat base.repo 
+  541  yum install ansible
+  542  yum install -y ansible-core
+  543  cat /etc/yum.repos.d/base.repo 
+  544  yum install -y ansible-core
+  545  bc
+  546  cd /etc/ansible/
+  547  ls -lrt
+  548  cd hosts
+  549  cat hosts
+  550  vi hosts 
+  551  ip a
+  552  vi hosts 
+  553  cat hosts
+  554  ssh 192.168.56.104
+  555  ssh-copy-id 192.168.56.104
+  556  ssh-copy-id root@192.168.56.104
+  557  ssh-copy-id root@192.168.56.102
+  558  cd .ssh
+  559  mkdir .ssh
+  560  cd .ssh
+  561  ll
+  562  ssh-keygen -t rsa
+  563  ssh-copy-id root@192.168.56.102
+  564  ssh-copy-id root@192.168.56.104
+  565  ssh-copy-id root@192.168.56.105
+  566  ssh-copy-id root@192.168.56.106
+  567  ansible linux_servers -m ping
+  568  pwd
+  569  cd
+  570  pwd
+  571  cp -rp /etc/ansible/.ssh .
+  572  cd .ssh
+  573  ls -lrt
+  574  cd /etc/ansible/
+  575  ls -laft
+  576  ls -lart
+  577  rm -rf .ssh
+  578  pwd
+  579  cd
+  580  cd .ssh
+  581  ls -lrt
+  582  cd /etc/ansible/
+  583  ls -lrt
+  584  vi hosts
+  585  ansible linux_servers -m ping
+  586  ls -lrt
+  587  cd
+  588  pwd
+  589  df -h
+  590  cd /etc/ansible/
+  591  ls -lrt
+  592  vi create_user.yml
+  593  ansible-playbook create_user.yml 
+  594  cat create_user.yml 
+  595  vi create_user.yml
+  596  ansible-playbook create_user.yml 
+  597  vi create_user.yml
+  598  ansible-playbook create_user.yml 
+  599  ssh -q 192.168.56.102 cat /etc/passwd|grep -i devo 
+  600  ssh -q 192.168.56.102 cat /etc/passwd|grep -i anees
+  601  vi create_user.yml
+  602  vi hosts
+  603  ansible linux_servers -m ping
+  604  ssh-copy-ip root@192.168.56.101
+  605  ssh-copy-id root@192.168.56.101
+  606  ansible linux_servers -m ping
+  607  ansible-playbook create_user.yml 
+  608  cat /etc/sudoers
+  609  ansible-playbook create_user.yml 
+  610  cd /etc/ansible/
+  611  ls -lrt
+  612  cat ansible.cfg 
+  613  history
+  614  pwd
+  615  cd
+  616  ls -lart
+  617  mv .bash_profile bkp_profile
+  618  vi .bash_profile
+  619  cd /etc
+  620  cd ansible/
+  621  pwd
+  622  ls -lrt
+  623  vi shutdown.yml
+  624  cat create_user.yml 
+  625  vi shutdown.yml
+  626  cat shutdown.yml 
+  627  vi shutdown.yml
+  628  ansible-playbook shutdown.yml 
+  629  vi shutdown.yml
+  630  ansible-playbook shutdown.yml 
+  631  vi shutdown.yml
+  632  ansible-playbook shutdown.yml 
+  633  cat shutdown.yml 
+  634  vi shutdown.yml
+  635  cat shutdown.yml 
+  636  ansible-playbook shutdown.yml 
+  637  vi shutdown.yml
+  638  ansible-playbook shutdown.yml 
+  639  cat shutdown.yml 
+  640  ansible-playbook shutdown.yml --syntax-check
+  641  ansible-galaxy collection install ansible.posix
+  642  vi shutdown.yml
+  643  ansible-galaxy collection list | grep posix
+  644  ansible-playbook shutdown.yml 
+  645  iniit 0
+  646  cd
+  647  init 0
+  648  ip a
+  649  clear
+  650  nmcli device status
+  651  nmtui
+  652  nmcli device status
+  653  nmtui
+  654  nmcli device status
+  655  nmcli show route
+  656  netstat 
+  657  nmcli device status
+  658  nmtui
+  659  systemctl status NetworkManager
+  660  systemctl restart NetworkManager
+  661  systemctl status NetworkManager
+  662  clear
+  663  nmcli device status
+  664  nmcli conn show enp0s3|grep -i ip
+  665  ip route show
+  666  nmcli con show enp0s8
+  667  nmcli con show enp0s8|grep -i address
+  668  nmcli con mod up enp0s8
+  669  nmcli con mod enp0s8 up
+  670  nmcli device status
+  671  nmtui
+  672  nmcli device status
+  673  nmtui
+  674  nmcli device status
+  675  nmtui
+  676  nmcli device status
+  677  ip a
+  678  ping 8.8.8.8
+  679  systemctl restart NetworkManager
+  680  systemctl status NetworkManager
+  681  ip a
+  682  cd /etc
+  683  cd ansible/
+  684  ll
+  685  ansible hosts -m ping
+  686  ansible -i hosts -m ping
+  687  man ansible
+  688  history
+  689  cat hosts
+  690  ansible linux_servers -m ping
+  691  ansible linux_servers -m ping|grep -i pong
+  692  yum repolist ngnix
+  693  df -h
+  694  yum list ngnix
+  695  yum repolist
+  696  ll
+  697  ansible-playbook -i linux_servers create_user.yml 
+  698  ansible-playbook linux_servers create_user.yml 
+  699  ansible-playbook create_user.yml 
+  700  vi person.yml
+  701  vi app_install.yml
+  702  ll
+  703  ansible-playbook app_install.yml 
+  704  history|grep -i synt
+  705  ansible-playbook app_install.yml  --syntex-check
+  706  ansible-playbook app_install.yml  --syntax-check
+  707  vi app_install.yml
+  708  ansible-playbook app_install.yml  --syntax-check
+  709  vi app_install.yml
+  710  ansible-playbook app_install.yml  --syntax-check
+  711  vi app_install.yml
+  712  ansible-playbook app_install.yml  --syntax-check
+  713  vi app_install.yml
+  714  ansible-playbook app_install.yml  --syntax-check
+  715  cat app_install.yml
+  716  vi app_install.yml
+  717  ansible-playbook app_install.yml  --syntax-check
+  718  vi app_install.yml
+  719  ansible-playbook app_install.yml  --syntax-check
+  720  cat>abcd.yml
+  721  ansible-playbook abcd.yml  --syntax-check
+  722  cat abcd.yml 
+  723  vi abcd.yml 
+  724  vi app_install.yml
+  725  ansible-playbook app_install.yml  --syntax-check
+  726  vi app_install.yml
+  727  vi abcd.yml 
+  728  vi app_install.yml
+  729  diff app_install.yml abcd.yml 
+  730  cat app_install.yml 
+  731  cat abcd.yml 
+  732  ansible-playbook abcd.yml 
+  733  cat abcd.yml 
+  734  yum install git
+  735  ansible-playbook abcd.yml -vvv
+  736  cat abcd.yml 
+  737  cat /etc/fstab 
+  738  ansible-playbook abcd.yml 
+  739  cd /etc/ansible
+  740  ansible-playbook abcd.yml 
+  741  vi abcd.yml 
+  742  ansible-playbook abcd.yml 
+  743  vi abcd.yml 
+  744  cat abcd.yml 
+  745  which apt-get
+  746  vi abcd.yml 
+  747  ansible-playbook abcd.yml 
+  748  ngnix --version
+  749  uname -r
+  750  cat /etc/os-release 
+  751  ll
+  752  vi create_user.yml 
+  753  ansible-playbook create_user.yml 
+  754  vi firewalld_restart.yml
+  755  cat abc
+  756  cat abcd.yml 
+  757  vi firewalld_restart.yml
+  758  ansible-playbook firewalld_restart.yml 
+  759  vi firewalld_restart.yml
+  760  ansible-playbook firewalld_restart.yml 
+  761  ansible-playbook firewalld_restart.yml  --syntax-check
+  762  vi firewalld_restart.yml
+  763  ansible-playbook firewalld_restart.yml  --syntax-check
+  764  ansible-playbook firewalld_restart.yml 
+  765  cat>abc.yml
+  766  ansible-playbook abc.yml
+  767  history|grep -i ping
+  768  ansible linux_servers -m ping
+  769  vi hosts
+  770  ansible linux_servers -m ping
+  771  ansible-playbook abc.yml
+  772  init 0
+  773  ps -ef|grep 2671
+  774  kill -15 2671
+  775  sudo subscription-manager register
+  776   subscription-manager attach
+  777  sudo dnf repolist
+  778   subscription-manager --list|grep -i automation-platform
+  779  cd /etc/yum.repos.d/
+  780  cd ..
+  781  mkdir bkp_repos
+  782  cp -r yum.repos.d/AppStream bkp_repos/
+  783  cp yum.repos.d/AppStream bkp_repos/
+  784  ll yum.repos.d/AppStream
+  785  cd yum.repos.d/
+  786  ll
+  787  cd yum.repos.d/cd ..
+  788  cd ..
+  789  cp yum.repos.d/appstream.repo bkp_repos/
+  790  cp yum.repos.d/base.repo bkp_repos/
+  791  cd yum.repos.d/
+  792  ll
+  793  rm appstream.repo 
+  794  rm base.repo 
+  795  ll
+  796  cat appstream.repo 
+  797  rm appstream.repo 
+  798  ll
+  799   subscription-manager --list
+  800   subscription-manager attach
+  801   subscription-manager --list
+  802  dnf repolist
+  803   subscription-manager repos --list|grep -i automation-platform
+  804   subscription-manager repos --enable ansible-automation-platform-2.4-for-rhel-8-x86_64-debug-rpms
+  805   subscription-manager repos --list
+  806  dnf repolist
+  807  ansible-core --version
+  808  ansible --version
+  809  dnf install ansible-navigator
+  810  yum install ansible-navigator
+  811   subscription-manager repos --list|grep -i ansible-navigator
+  812  yum repolist
+  813  dnf install ansible-navigator
+  814  clear
+  815  watch uptime
+  816  bc
+  817  clear
+  818  bc
+  819  clear
+  820  cd /etc/ansible/
+  821  ls -lrt
+  822  mkdir stand
+  823  ll *.yml
+  824  cp *.yml stand/.
+  825  ll stand/
+  826  ll
+  827  rm *.yml
+  828  ll
+  829  cd stand
+  830  ll
+  831  ansible-playbook abc
+  832  ansible-playbook stand/abc
+  833  ansible-playbook abc.yml
+  834  clear
+  835  cd ..
+  836  ll
+  837  cd stand
+  838  vi user_maurya.yml
+  839  ll
+  840  cat create_user.yml 
+  841  vi user_maurya.yml
+  842  ansible-playbook user_maurya.yml --syntax-check
+  843  vi user_maurya.yml
+  844  ansible-playbook user_maurya.yml --syntax-check
+  845  ansible-playbook user_maurya.yml 
+  846  vi ../hosts 
+  847  ansible-playbook user_maurya.yml 
+  848  clear
+  849  ansible-playbook user_maurya.yml 
+  850  systemctl status ntp
+  851  systemctl status sshd
+  852  vi sshd_service_status.yml
+  853  ansible-playbook sshd_service_status.yml --syntax-check
+  854  vi sshd_service_status.yml
+  855  ll
+  856  cat firewalld_restart.yml 
+  857  vi sshd_service_status.yml
+  858  ansible-playbook sshd_service_status.yml --syntax-check
+  859  ansible-playbook sshd_service_status.yml 
+  860  ip a
+  861  cd /etc/ansible/stand/
+  862  ll
+  863  ansible-playbook sshd_service_status.yml 
+  864  cat sshd_service_status.yml 
+  865  vi sshd_service_status.yml
+  866  ansible-playbook sshd_service_status.yml --syntax-check
+  867  ansible-playbook sshd_service_status.yml 
+  868  vi sshd_service_status.yml
+  869  ansible-playbook sshd_service_status.yml 
+  870  vi sshd_service_status.yml
+  871  ansible-playbook sshd_service_status.yml --syntax-check
+  872  ansible-playbook sshd_service_status.yml 
+  873  vi firewalld_status_check.yml
+  874  ansible-playbook firewalld_status_check.yml --syntax-check
+  875  ansible-playbook firewalld_status_check.yml
+  876  vi firewalld_status_check.yml
+  877  ansible-playbook firewalld_status_check.yml --syntax-check
+  878  cat firewalld_restart.yml 
+  879  vi firewalld_status_check.yml
+  880  ansible-playbook firewalld_status_check.yml --syntax-check
+  881  vi firewalld_status_check.yml
+  882  ansible-playbook firewalld_status_check.yml --syntax-check
+  883  ansible-playbook firewalld_status_check.yml
+  884  vi firewalld_status_check.yml
+  885  ansible-playbook firewalld_status_check.yml
+  886  cat firewalld_status_check.yml 
+  887  vi firewalld_status_check.yml
+  888  ansible-playbook firewalld_status_check.yml
+  889  vi firewalld_status_check.yml
+  890  ansible-playbook firewalld_status_check.yml --syntax-check
+  891  ansible-playbook firewalld_status_check.yml
+  892  firewall-cmd --list-all
+  893  vi firewall_port800_enable.yml
+  894  ansible-playbook firewall_port800_enable.yml --syntax-check
+  895  vi firewall_port800_enable.yml
+  896  ansible-playbook firewall_port800_enable.yml --syntax-check
+  897  ansible-playbook firewall_port800_enable.yml
+  898  vi firewall_port800_enable.yml
+  899  ansible-playbook firewall_port800_enable.yml
+  900  vi firewall_port800_enable.yml
+  901  cat firewall_port800_enable.yml
+  902  vi firewall_port800_enable.yml
+  903  ansible-playbook firewall_port800_enable.yml
+  904  vi firewall_port800_enable.yml
+  905  ansible-playbook firewall_port800_enable.yml
+  906  vi firewall_port800_enable.yml
+  907  ansible-playbook firewall_port800_enable.yml
+  908  vi firewall_port800_enable.yml
+  909  ansible-playbook firewall_port800_enable.yml
+  910  clear
+  911  ansible-playbook firewall_port800_enable.yml
+  912  cat firewall_port800_enable.yml
+  913  cd
+  914  su - anees
+  915  password
+  916  passwd
+  917  su - anees
+  918  passwd anees
+  919  su - anees
+  920  cat /etc/sudoers
+  921  usermod -G wheel anees
+  922  su - anees
+  923  clear
+  924  cd /etc/ansible
+  925  ls -lrt
+  926  cd stand
+  927  cd ../roles
+  928  ll
+  929  cd
+  930  cat /etc/issue
+  931  vi /etc/issue
+  932  cat /etc/issue
+  933  vi /etc/ssh/sshd_config
+  934  systemctl restart sshd
+  935  vi /etc/issue
+  936  clear
+  937  vi /etc/issue
+  938  su - v1017872
+  939  su - anees
+  940  clear
+  941  su - anees
+  942  passwd anees
+  943  su - anees
+  944  cd /etc/ansible
+  945  cd roles
+  946  ansible-playbook delete_user.yml 
+  947  cat /etc/passwd|grep -i anees
+  948  vi user_onboarding_with_sudo.yml 
+  949  ansible-playbook user_onboarding_with_sudo.yml --syntax-check
+  950  vi user_onboarding_with_sudo.yml 
+  951  ansible-playbook user_onboarding_with_sudo.yml --syntax-check
+  952  ansible-playbook user_onboarding_with_sudo.yml
+  953  su - anees
+  954  cat /etc/passwd
+  955  su - maurya
+  956  clear
+  957  ll
+  958  cat delete_user.yml 
+  959  cat user_onboarding_with_sudo.yml 
+  960  cd
+  961  cd /etc/sudoers.d/
+  962  ll
+  963  cd
+  964  curl --version
+  965  vim --version
+  966  git --version
+  967  wget --version 
+  968  net-tools --version 
+  969  lsof --version 
+  970  chromy --version
+  971  ntp --version
+  972  rsyslog --version
+  973  cd /etc/ansible
+  974  cd stand
+  975  ll
+  976  cat app_install.yml 
+  977  vi app_install.yml 
+  978  ansible-playbook app_install.yml --syntax-check 
+  979  vi app_install.yml 
+  980  ansible-playbook app_install.yml --syntax-check 
+  981  ansible-playbook app_install.yml
+  982  vi app_install.yml 
+  983  ansible-playbook app_install.yml
+  984  ll
+  985  cat abc
+  986  cat abc.yml 
+  987  ll
+  988  vi app_install.yml 
+  989  cat app_install.yml 
+  990  vi app_install.yml 
+  991  ansible-playbook app_install.yml
+  992  yum install ntp
+  993  chrony --version
+  994  ansible-playbook app_install.yml
+  995  yum repolist
+  996  vi app_install.yml 
+  997  ansible-playbook app_install.yml
+  998  init 0
+  999  history
+ 1000  history>/etc/ansible/history_16022026

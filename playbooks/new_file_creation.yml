@@ -1,0 +1,30 @@
+---
+- name: Create new file with specific data
+  hosts: all
+  become: true
+  gather_facts: no
+
+  tasks:
+    - name: Create file comtent
+      set_fact:
+        file_content: |
+          --------------------------------------------------------------------------------
+          |                                                                              |
+          |  |     |  |-------|  |----\    |     |  |  |   |  |   |  |  |  |   |  |----|
+          |  |  |  |  |   |    |  |    \   |  |  |  |  |\  |  |   |  |  |  |   |  |   |
+          |  |  |  |  |   |    |  |     |  |  |  |  |  | \ |  |   |  |  |  |---|  |---|
+          |  |  |  |  |   |    |  |    /   |  |  |  |  |  \|  |   |  |  |  |   |  |   |
+          |   \_____/   |-------|  |----/    \_____/   |  |   |   |_____|  |   |  |----|
+          |                                                                              |
+          |                Unauthorized Access Strictly Prohibited                       |
+          |                All Activities Are Monitored and Logged                       |
+          |                                                                              |
+          --------------------------------------------------------------------------------
+
+    
+    - name: Update content in new file
+      lineinfile:
+        path: /etc/ansible/playbooks/new_file_creation.txt
+        line: "{{ file_content }}"
+        create: yes
+        insertafter: EOF

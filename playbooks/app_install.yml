@@ -1,0 +1,14 @@
+---
+- name: Install Packages
+  hosts: linux_servers
+  become: true
+
+  tasks:
+    - name: install packages
+      package:
+        name:
+          - chrony 
+          - rsyslog
+          - net-tools
+          - vim
+        state: present

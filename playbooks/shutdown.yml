@@ -1,0 +1,13 @@
+---
+- name: Shutter Band Karo
+  hosts: linux_servers
+  become: yes
+  gather_facts: no
+  
+  tasks: 
+       - name: Shutdown the system 
+         ansible.posix.shutdown:
+             msg: "Shutdown triggered by Ansible" 
+             delay: 10
+
+ 

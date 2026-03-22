@@ -1,0 +1,13 @@
+---
+- name: Install Packages
+  hosts: linux_servers
+  become: true
+
+  tasks:
+    - name: Install packages
+      package:
+        name:
+          - nginx
+          - git
+          - curl
+        state: present

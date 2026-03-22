@@ -1,0 +1,10 @@
+---
+- name: install apache httpd service
+  yum:
+    service: httpd
+    state: present
+
+- name: Start httpd service
+  service:
+    name: httpd
+    state: started

@@ -1,0 +1,11 @@
+---
+- name: Copy files from Control Node to all
+  hosts: all
+  gather_facts: false
+  become: false
+
+  tasks:
+    - name: copy /data/temp/* file to dest
+      copy:
+        src: /data/temp/Hello_world.txt
+        dest: /home/

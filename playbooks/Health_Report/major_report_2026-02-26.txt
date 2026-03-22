@@ -1,0 +1,202 @@
+=============================================================================
+*                                                                           *
+*                            Server Health Report                           *
+*                                                                           *
+=============================================================================
+Hostname : " 192.168.56.105 "
+OS Type : "RedHat"
+=============================================================================
+Sysyem Uptime :
+ 10:11:27 up  1:29,  2 users,  load average: 0.20, 0.05, 0.05
+
+CUP Utiliztion :
+Linux 4.18.0-477.10.1.el8_8.x86_64 (LINUX.myguest.virtualbox.org) 	02/26/2026 	_x86_64_	(1 CPU)
+
+10:11:29 AM  CPU    %usr   %nice    %sys %iowait    %irq   %soft  %steal  %guest  %gnice   %idle
+10:11:29 AM  all    3.77    0.31    1.80    0.15    0.68    0.14    0.00    0.00    0.00   93.15
+
+Memory Utilization :
+              total        used        free      shared  buff/cache   available
+Mem:           1778         291         965           8         521        1322
+Swap:          1023           0        1023
+
+Disk Space Utilization :
+Filesystem                   Size  Used Avail Use% Mounted on
+devtmpfs                     871M     0  871M   0% /dev
+tmpfs                        890M  128K  890M   1% /dev/shm
+tmpfs                        890M  8.6M  881M   1% /run
+tmpfs                        890M     0  890M   0% /sys/fs/cgroup
+/dev/sda1                     19G  4.0G   14G  23% /
+/dev/sr1                      12G   12G     0 100% /mnt/cdrom
+/dev/mapper/vg_data-lv_data  7.0G   83M  6.9G   2% /data
+tmpfs                        178M     0  178M   0% /run/user/0
+
+Active Gateways:
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags   MSS Window  irtt Iface
+0.0.0.0         10.0.2.2        0.0.0.0         UG        0 0          0 enp0s3
+10.0.2.0        0.0.0.0         255.255.255.0   U         0 0          0 enp0s3
+192.168.56.0    0.0.0.0         255.255.255.0   U         0 0          0 enp0s8
+
+Attached Devices :
+NAME                MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
+sda                   8:0    0   20G  0 disk 
+├─sda1                8:1    0   19G  0 part /
+└─sda2                8:2    0    1G  0 part [SWAP]
+sdb                   8:16   0    5G  0 disk 
+└─sdb1                8:17   0    5G  0 part 
+  └─vg_data-lv_data 253:0    0    7G  0 lvm  /data
+sdc                   8:32   0    2G  0 disk 
+└─vg_data-lv_data   253:0    0    7G  0 lvm  /data
+sr0                  11:0    1 1024M  0 rom  
+sr1                  11:1    1 11.7G  0 rom  /mnt/cdrom      
+=============================================================================
+
+=============================================================================
+*                                                                           *
+*                            Server Health Report                           *
+*                                                                           *
+=============================================================================
+Hostname : " 192.168.56.106 "
+OS Type : "RedHat"
+=============================================================================
+Sysyem Uptime :
+ 10:11:27 up  1:29,  2 users,  load average: 0.00, 0.00, 0.00
+
+CUP Utiliztion :
+Linux 4.18.0-477.10.1.el8_8.x86_64 (oradb1) 	02/26/2026 	_x86_64_	(1 CPU)
+
+10:11:29 AM  CPU    %usr   %nice    %sys %iowait    %irq   %soft  %steal  %guest  %gnice   %idle
+10:11:29 AM  all    1.33    0.38    0.90    0.11    0.32    0.05    0.00    0.00    0.00   96.90
+
+Memory Utilization :
+              total        used        free      shared  buff/cache   available
+Mem:           1778         143        1145           8         489        1597
+Swap:          1023           0        1023
+
+Disk Space Utilization :
+Filesystem      Size  Used Avail Use% Mounted on
+devtmpfs        871M     0  871M   0% /dev
+tmpfs           890M     0  890M   0% /dev/shm
+tmpfs           890M  8.5M  881M   1% /run
+tmpfs           890M     0  890M   0% /sys/fs/cgroup
+/dev/sda1        19G   16G  2.3G  88% /
+/dev/sr1         12G   12G     0 100% /mnt/cdrom
+tmpfs           178M     0  178M   0% /run/user/0
+
+Active Gateways:
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags   MSS Window  irtt Iface
+10.10.10.0      0.0.0.0         255.255.255.0   U         0 0          0 enp0s3
+192.168.56.0    0.0.0.0         255.255.255.0   U         0 0          0 enp0s8
+
+Attached Devices :
+NAME   MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
+sda      8:0    0   20G  0 disk 
+├─sda1   8:1    0   19G  0 part /
+└─sda2   8:2    0    1G  0 part [SWAP]
+sr0     11:0    1 1024M  0 rom  
+sr1     11:1    1 11.7G  0 rom  /mnt/cdrom      
+=============================================================================
+
+=============================================================================
+*                                                                           *
+*                            Server Health Report                           *
+*                                                                           *
+=============================================================================
+Hostname : " 192.168.56.105 "
+OS Type : "RedHat"
+=============================================================================
+Sysyem Uptime :
+ 18:42:59 up 10:01,  2 users,  load average: 5.25, 4.96, 4.32
+
+CUP Utiliztion :
+Linux 4.18.0-477.10.1.el8_8.x86_64 (LINUX.myguest.virtualbox.org) 	02/26/2026 	_x86_64_	(1 CPU)
+
+06:43:05 PM  CPU    %usr   %nice    %sys %iowait    %irq   %soft  %steal  %guest  %gnice   %idle
+06:43:05 PM  all    7.89    0.28    8.96    0.09    0.39    0.09    0.00    0.00    0.00   82.30
+
+Memory Utilization :
+              total        used        free      shared  buff/cache   available
+Mem:           1778         274         937          16         566        1330
+Swap:          1023           0        1023
+
+Disk Space Utilization :
+Filesystem                   Size  Used Avail Use% Mounted on
+devtmpfs                     871M     0  871M   0% /dev
+tmpfs                        890M  128K  890M   1% /dev/shm
+tmpfs                        890M   17M  873M   2% /run
+tmpfs                        890M     0  890M   0% /sys/fs/cgroup
+/dev/sda1                     19G  4.0G   14G  23% /
+/dev/sr1                      12G   12G     0 100% /mnt/cdrom
+/dev/mapper/vg_data-lv_data  7.0G  113M  6.9G   2% /data
+tmpfs                        178M     0  178M   0% /run/user/0
+
+Active Gateways:
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags   MSS Window  irtt Iface
+0.0.0.0         10.0.2.2        0.0.0.0         UG        0 0          0 enp0s3
+10.0.2.0        0.0.0.0         255.255.255.0   U         0 0          0 enp0s3
+192.168.56.0    0.0.0.0         255.255.255.0   U         0 0          0 enp0s8
+
+Attached Devices :
+NAME                MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
+sda                   8:0    0   20G  0 disk 
+├─sda1                8:1    0   19G  0 part /
+└─sda2                8:2    0    1G  0 part [SWAP]
+sdb                   8:16   0    5G  0 disk 
+└─sdb1                8:17   0    5G  0 part 
+  └─vg_data-lv_data 253:0    0    7G  0 lvm  /data
+sdc                   8:32   0    2G  0 disk 
+└─vg_data-lv_data   253:0    0    7G  0 lvm  /data
+sr0                  11:0    1 1024M  0 rom  
+sr1                  11:1    1 11.7G  0 rom  /mnt/cdrom      
+=============================================================================
+
+=============================================================================
+*                                                                           *
+*                            Server Health Report                           *
+*                                                                           *
+=============================================================================
+Hostname : " 192.168.56.106 "
+OS Type : "RedHat"
+=============================================================================
+Sysyem Uptime :
+ 18:42:44 up 10:00,  2 users,  load average: 0.00, 0.00, 0.00
+
+CUP Utiliztion :
+Linux 4.18.0-477.10.1.el8_8.x86_64 (oradb1) 	02/26/2026 	_x86_64_	(1 CPU)
+
+06:42:49 PM  CPU    %usr   %nice    %sys %iowait    %irq   %soft  %steal  %guest  %gnice   %idle
+06:42:49 PM  all    0.81    0.28    0.51    0.06    0.18    0.03    0.00    0.00    0.00   98.13
+
+Memory Utilization :
+              total        used        free      shared  buff/cache   available
+Mem:           1778         143        1141           8         493        1597
+Swap:          1023           0        1023
+
+Disk Space Utilization :
+Filesystem      Size  Used Avail Use% Mounted on
+devtmpfs        871M     0  871M   0% /dev
+tmpfs           890M     0  890M   0% /dev/shm
+tmpfs           890M  8.5M  881M   1% /run
+tmpfs           890M     0  890M   0% /sys/fs/cgroup
+/dev/sda1        19G   16G  2.3G  88% /
+/dev/sr1         12G   12G     0 100% /mnt/cdrom
+tmpfs           178M     0  178M   0% /run/user/0
+
+Active Gateways:
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags   MSS Window  irtt Iface
+10.10.10.0      0.0.0.0         255.255.255.0   U         0 0          0 enp0s3
+192.168.56.0    0.0.0.0         255.255.255.0   U         0 0          0 enp0s8
+
+Attached Devices :
+NAME   MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
+sda      8:0    0   20G  0 disk 
+├─sda1   8:1    0   19G  0 part /
+└─sda2   8:2    0    1G  0 part [SWAP]
+sr0     11:0    1 1024M  0 rom  
+sr1     11:1    1 11.7G  0 rom  /mnt/cdrom      
+=============================================================================
+

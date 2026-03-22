@@ -1,0 +1,19 @@
+---
+- name: Restart Firewall service
+  hosts: linux_servers
+  become: true
+
+  tasks:
+    - name: Check firewalld status
+      systemd:
+        name: firewalld 
+      register: f_status
+    - name: print status
+      debug:
+        var: f_status.status.ActiveState
+
+    - name: Restart firewalld
+      service:
+        name: firewalld
+        state: started
+      when: f_status.status.ActiveState == "inactive"

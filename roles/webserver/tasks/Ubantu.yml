@@ -1,0 +1,10 @@
+---
+- name: Intall httpd on ubantu servers
+  yum:
+    service: apache2
+    state: true
+
+- name: start httpd service on ubantu servers
+  service:
+    name: apache
+    state: started

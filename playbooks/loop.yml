@@ -1,0 +1,19 @@
+---
+- name: Installing packages using loop
+  hosts: all
+  become: true 
+
+  vars:
+    packages:
+      - vim
+      - curl
+      - httpd
+
+  tasks:
+    - name: Install the packages
+      yum:
+        name: "{{ item }}"
+        state: present
+      loop: "{{ packages }}"
+      debug:
+        msg: " {{ item }} is installed "

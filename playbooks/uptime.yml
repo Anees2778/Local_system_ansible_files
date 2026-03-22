@@ -1,0 +1,14 @@
+---
+- name: Uptime of the servers
+  hosts: all
+  gather_facts: no
+  become: false
+
+  tasks:
+    - name: Check uptime
+      ansible.builtin.command: uptime
+      register: uptime_output
+
+    - name: Print Output
+      debug:
+        msg: "{{ uptime_output.failed }}"

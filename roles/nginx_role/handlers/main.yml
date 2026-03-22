@@ -1,0 +1,6 @@
+---
+# handlers file for nginx_role
+- name: restart_ngnix
+  service:
+    name: nginx
+    state: restarted

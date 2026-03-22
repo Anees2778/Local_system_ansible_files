@@ -1,0 +1,14 @@
+---
+- name: Checking status of sshd service
+  hosts: linux_servers
+  become: false
+
+  tasks:
+    - name: sshd service status check
+      systemd:
+        name: sshd
+      register: sshd_status
+
+    - name: sshd service status
+      debug:
+        msg: "SSHD service is {{ sshd_status.status.ActiveState }} on {{ inventory_hostname }}"

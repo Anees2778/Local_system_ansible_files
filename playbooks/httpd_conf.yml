@@ -1,0 +1,20 @@
+---
+- name: Configure the httpd 
+  hosts: all
+  become: true
+  
+  tasks:
+    - name: deploy the updated httpd.conf
+      template: 
+        src: /etc/ansible/templates/httpd.conf.j2
+        dest: /etc/httpd/conf.d/custom.conf
+        create: yes
+        backup: no
+      notify: restart_httpd
+
+
+  handlers:
+    - name: restart_httpd
+      service:
+        name: httpd
+        state: restarted

@@ -1,0 +1,12 @@
+---
+- name: create user
+  hosts: linux_servers
+  become: true
+
+  tasks:
+    - name: create user maurya
+      user: 
+        name: maurya
+        uid: 3004
+        shell: /bin/bash
+        comment: SysAdmin User

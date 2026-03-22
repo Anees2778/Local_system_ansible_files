@@ -1,0 +1,29 @@
+---
+# tasks file for apache
+- name: Disable SElinux
+  command: "setenforce 0"
+  ignore_errors: yes
+
+- name: check SELinux enforcing state
+  command: getenforce
+  register: getenforce_status
+
+- name: print SELinux status
+  debug:
+    msg: "{{ getenforce_status.stdout }}"
+
+- name: Deploy httpd configuration from template
+  template:
+    src: /etc/ansible/roles/apache/templates/httpd.conf.j2
+    dest: /etc/httpd/conf/httpd.conf
+    backup: yes
+    owner: root
+    group: root
+    mode: 0644
+  notify: restart_http
+
+- name: Start and enable httpd
+  service:
+    name: httpd
+    state: started
+    enabled: yes

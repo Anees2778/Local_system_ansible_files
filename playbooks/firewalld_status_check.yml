@@ -1,0 +1,30 @@
+---
+- name: firewalld status check
+  hosts: linux_servers
+  become: true 
+
+  tasks:
+    - name: firewalld service status check
+      systemd:
+        name: firewalld
+      register: firewalld_status_before
+
+    - name: Print status for firewalld
+      debug:
+        msg: "Firewalld service is {{ firewalld_status_before.status.ActiveState }} on {{ inventory_hostname }}"
+
+    - name: If service is stopped, Start it
+      service:
+        name: firewalld
+        state: started
+
+    - name: Get the firewalld status 
+      systemd:
+        name: firewalld
+      register: firewalld_status_after
+
+  
+    - name: Print status for firewalld
+      debug:
+        msg: "Firewalld service is {{ firewalld_status_after.status.ActiveState }} on {{ inventory_hostname }}"
+

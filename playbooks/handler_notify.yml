@@ -1,0 +1,24 @@
+---
+- name: Testing handlers and notify
+  hosts: all
+  become: false
+
+  tasks:
+    - name: Find the file and update the data
+      lineinfile:
+        path: /etc/sshd_config_tmp
+        regexp: '^Banner'
+        line: 'Banner /etc/AneesG'
+        state: present
+        backup: yes
+      notify: restart_firewall
+
+  handlers:
+    - name: restart_firewall
+      systemd:
+        name: firewalld
+        state: started
+  
+    - name: print_update
+      debug:
+        msg: "firewalld restarted"

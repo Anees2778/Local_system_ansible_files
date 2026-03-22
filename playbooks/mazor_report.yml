@@ -1,0 +1,69 @@
+---
+- name: Mazor health report of the server
+  hosts: all
+  become: true
+
+  tasks:
+    - name: System Uptime 
+      command: "uptime"
+      register: system_uptime
+
+    - name: CPU Utilization
+      command: "mpstat"
+      register: cpu_utilization 
+
+    - name: Memory utilization
+      command: "free -m"
+      register: memory_utilization
+
+    - name: Disk space Utilization
+      command: "df -h"
+      register: disk_space_utilization
+
+    - name: Working Gateways
+      command: "netstat -nr"
+      register: active_gateways
+
+    - name: Connected Devices
+      command: "lsblk"
+      register: devices
+
+    - name: Create content
+      set_fact: 
+        output_content: |
+          =============================================================================
+          *                                                                           *
+          *                            Server Health Report                           *
+          *                                                                           *
+          =============================================================================
+          Hostname : " {{ inventory_hostname }} "
+          OS Type : "{{ ansible_os_family }}"
+          =============================================================================
+          Sysyem Uptime :
+          {{ system_uptime.stdout }}
+  
+          CUP Utiliztion :
+          {{ cpu_utilization.stdout }}
+
+          Memory Utilization :
+          {{ memory_utilization.stdout }}
+
+          Disk Space Utilization :
+          {{ disk_space_utilization.stdout }}
+
+          Active Gateways:
+          {{ active_gateways.stdout }}
+
+          Attached Devices :
+          {{ devices.stdout }}      
+          =============================================================================
+
+
+    - name: Creating Output file
+      delegate_to: localhost
+      run_once: false
+      lineinfile:
+        path: "./Health_Report/major_report_{{ ansible_date_time.date }}.txt"
+        line: "{{ output_content }}"
+        create: yes
+        insertafter: EOF

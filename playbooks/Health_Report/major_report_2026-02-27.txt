@@ -1,0 +1,55 @@
+=============================================================================
+*                                                                           *
+*                            Server Health Report                           *
+*                                                                           *
+=============================================================================
+Hostname : " 192.168.56.104 "
+OS Type : "RedHat"
+=============================================================================
+Sysyem Uptime :
+ 10:49:06 up 16 min,  2 users,  load average: 0.16, 0.04, 0.05
+
+CUP Utiliztion :
+Linux 4.14.35-1902.300.11.el7uek.x86_64 (PRServer) 	02/27/2026 	_x86_64_	(1 CPU)
+
+10:49:11 AM  CPU    %usr   %nice    %sys %iowait    %irq   %soft  %steal  %guest  %gnice   %idle
+10:49:11 AM  all    1.04    0.00    1.18    0.37    0.00    0.05    0.00    0.00    0.00   97.37
+
+Memory Utilization :
+              total        used        free      shared  buff/cache   available
+Mem:           1725         130        1155           0         440        1450
+Swap:          1023           0        1023
+
+Disk Space Utilization :
+Filesystem                Size  Used Avail Use% Mounted on
+devtmpfs                  846M     0  846M   0% /dev
+tmpfs                     863M     0  863M   0% /dev/shm
+tmpfs                     863M  596K  863M   1% /run
+tmpfs                     863M     0  863M   0% /sys/fs/cgroup
+/dev/sda1                  19G  6.8G   11G  39% /
+/dev/mapper/vg_00-var_lv   99G   61M   94G   1% /my_var
+/dev/mapper/vg_00-tmp     394G   73M  374G   1% /tmp
+/dev/sr1                  8.6G  8.6G     0 100% /mnt/cdrom
+tmpfs                     173M     0  173M   0% /run/user/0
+
+Active Gateways:
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags   MSS Window  irtt Iface
+0.0.0.0         10.0.2.2        0.0.0.0         UG        0 0          0 enp0s3
+0.0.0.0         192.168.56.1    0.0.0.0         UG        0 0          0 enp0s8
+10.0.2.0        0.0.0.0         255.255.255.0   U         0 0          0 enp0s3
+192.168.56.0    0.0.0.0         255.255.255.0   U         0 0          0 enp0s8
+
+Attached Devices :
+NAME             MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
+sdb                8:16   0 500.7G  0 disk 
+└─sdb1             8:17   0 500.7G  0 part 
+  ├─vg_00-tmp    252:1    0   400G  0 lvm  /tmp
+  └─vg_00-var_lv 252:0    0   100G  0 lvm  /my_var
+sr0               11:0    1  1024M  0 rom  
+sda                8:0    0    20G  0 disk 
+├─sda2             8:2    0     1G  0 part [SWAP]
+└─sda1             8:1    0    19G  0 part /
+sr1               11:1    1   8.5G  0 rom  /mnt/cdrom      
+=============================================================================
+

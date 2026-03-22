@@ -1,0 +1,50 @@
+=============================================================
+=================== System Health Report ====================
+=============================================================
+Hostname: "192.168.56.105"
+------------------------------------
+------------------------------------
+Uptime :-
+" 10:12:00 up 23:44,  1 user,  load average: 0.74, 0.16, 0.05"
+-------------------------------------------------------------
+Free Memory :-
+"              total        used        free      shared  buff/cache   available
+Mem:           1778         308         295          21        1175        1266
+Swap:          1023           6        1017"
+-------------------------------------------------------------
+Disk Utilisation :-
+"Filesystem                   Size  Used Avail Use% Mounted on
+devtmpfs                     872M     0  872M   0% /dev
+tmpfs                        890M  176K  890M   1% /dev/shm
+tmpfs                        890M   25M  865M   3% /run
+tmpfs                        890M     0  890M   0% /sys/fs/cgroup
+/dev/sda1                     19G  6.4G   12G  36% /
+/dev/sr1                      12G   12G     0 100% /mnt/cdrom
+/dev/mapper/vg_data-lv_data  7.0G   83M  6.9G   2% /data
+tmpfs                        178M     0  178M   0% /run/user/0"
+
+=============================================================
+=================== System Health Report ====================
+=============================================================
+Hostname: "192.168.56.106"
+------------------------------------
+------------------------------------
+Uptime :-
+" 10:15:05 up 11:36,  1 user,  load average: 1.07, 0.24, 0.08"
+-------------------------------------------------------------
+Free Memory :-
+"              total        used        free      shared  buff/cache   available
+Mem:           1778         149         690           8         938        1590
+Swap:          1023           0        1023"
+-------------------------------------------------------------
+Disk Utilisation :-
+"Filesystem            Size  Used Avail Use% Mounted on
+devtmpfs              871M     0  871M   0% /dev
+tmpfs                 890M     0  890M   0% /dev/shm
+tmpfs                 890M  8.5M  881M   1% /run
+tmpfs                 890M     0  890M   0% /sys/fs/cgroup
+/dev/sda1              19G   16G  2.1G  89% /
+/dev/sr1               12G   12G     0 100% /mnt/cdrom
+192.168.56.105:/data  7.0G   83M  6.9G   2% /shared_data
+tmpfs                 178M     0  178M   0% /run/user/0"
+

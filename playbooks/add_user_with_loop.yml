@@ -1,0 +1,13 @@
+---
+- name: Adding multiple users with loop
+  hosts: all
+  become: true
+  
+  tasks:
+    - name: Add Users
+      user:
+        name: "{{ item.name }}"
+        state: absent 
+      loop:
+        - { name: "Amar", shell: "/bin/bash" }
+        - { name: "sarvesh", shell: "/bin/bash" }
